@@ -2,24 +2,23 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/yandex-cloud/yandex" {
-  version     = "0.245.0"
+  version     = "0.257.0"
   constraints = "~> 0.245"
   hashes = [
-    "h1:IN0JX62+1c7KJwh1CZ93RNZ10RSh7/QWaXdZCCsqGgo=",
-    "h1:OEPkXgauCQxxh6OLjnIzjFChPZTSSFawFvBMybY8PbY=",
-    "h1:d6a4Qpi5Fv5VYc3kgr2IDfruPMQ0rpp+CGCy8nQM838=",
-    "zh:23b3c175a2a6556f827a561a4cf9767969330e65295758f529805a0bd3db8739",
-    "zh:2fd22411a4c0957704427f8fc7361083d56da87e48c0a828a68d7d6d3f46eaa8",
-    "zh:552cf8b2a2bfd84e11c4cc69181c03773eccf58517ed8e1ec7264dfa13316878",
-    "zh:642d4dd686dcb0cd2f33ff027e905220c17d9b2a73287077ae72be7f697d5460",
-    "zh:8011eadc8a1a13ded48e73bfabcaba8653efaaa20c813599b9bf974affdd48f0",
-    "zh:8b6b84fc92041b80a0a91adf9afbb42e7b67e93b82b1eeb69b18a7d241bc811f",
-    "zh:a222d47f79519e45cba1384e6039f896e24af774d2a8ef19432a39c8f5af6e03",
-    "zh:c1013b4c23fa62c5b52b955235cc65697d5727bca52f3b26976391914a9aab37",
-    "zh:c50c6302d69f237186fd40fd25edcded56fe42e3b96f908846151ed62ac40485",
-    "zh:cdb3a682f2a9f07bcc3c48a58777e88ff3f53979330cb1fa241c93cee0891e1a",
-    "zh:daa1a5ecd8ea88db12b56cc241e36673613a6da25f48df0f46070b0ed0863bbb",
-    "zh:db189cd9399949711fdd36a83cd8f9b439d8effbf1521afee91efaa271b9de44",
-    "zh:fa1fb7e31fb09c85b0c6e8095a734ba2c6343da77fb66601eddc4ee42b5e3c51",
+    "h1:18MCyYzGIeKTgNWkJzVi2FcrIVaSU+08/KRM9tClsnY=",
+    "h1:HW53oZOSL8r2BSABFOx6lkQFSSJzDkqgUgY4Ly9IW0E=",
+    "h1:POhHjTKWZoNgmu5j3XUio2U8kl00GPoctJ95wHEkfvs=",
+    "zh:013a9500e8cafeb1e782f404708131b4896dfb87ac5dfd5f807a55f14e64d086",
+    "zh:17433ccc4b2ed835be16dc04ea99b4104d7728cc1cd1c49e1221e7990c68d4cd",
+    "zh:49757ff3d77dd457841c0c8fdd6c5ea79e210a80617a88bfe0073841360384e7",
+    "zh:4bff881dfeaa49aa8bd8273f3bb40da0f4eb3eccc953acde8115aad3f545bd27",
+    "zh:8de47af725df7ec1cf7932ca4935b9378365bfe4f0aa00331b73966b915d6f6e",
+    "zh:9bc3c5586e4aeade9fc6579a856568f87d2d06268c5db9c3cf5e2cda394261b2",
+    "zh:cbc478b9beb23b74d0d017dd2494dedd2d844165230e5cb5f65b9076bdffbffb",
+    "zh:dc9b5364a80653feaec9129a5bb54614f821eb187a05581638bc2f2589cc9347",
+    "zh:e15036e7533bf83c33a618c7497a19d99f44c2eb9da5ba6aa0b4f003fd102784",
+    "zh:e37963c75ae55a90dc1986281df9f837557d86556446058707073b7ea6f46cf6",
+    "zh:f6680991c4a7398577eb7bae6bf0f1ea1195eb592b8b2198d3814c4563e3bdab",
+    "zh:ff6300ce6a03153cb2df784c727b12ad25364441fc1764d75ff7423e9e1946b6",
   ]
 }
